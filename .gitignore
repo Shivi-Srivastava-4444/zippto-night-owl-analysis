@@ -19,3 +19,16 @@ Thumbs.db
 
 # Raw/private data
 data/raw/
+data/raw/.venv/
+
+data/raw/.venv/
+
+# Virtual environments
+.venv/
+venv/
+data/raw/.venv/
+.venv/
+venv/
+**/.venv/
+__pycache__/
+*.pyc
