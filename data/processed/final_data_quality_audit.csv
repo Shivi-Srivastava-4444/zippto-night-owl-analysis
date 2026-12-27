@@ -1,0 +1,12 @@
+Metric,Value
+Original rows,340249
+Rows after exact duplicate removal,339116
+Test orders excluded,911
+Analysis orders,338205
+Delivered orders,319394
+Cancelled orders,8725
+Refund rows,10086
+Missing order IDs,0
+Duplicate order IDs,2558
+Missing timestamps,0
+Missing delivered minutes in delivered orders,0

@@ -1,0 +1,13 @@
+Metric,Value
+Treatment customers,21098.0
+Control customers,20902.0
+Treatment night orders per user,0.7317281258887098
+Control night orders per user,0.637450961630466
+Absolute lift,0.09427716425824384
+Relative lift (%),14.789712453661158
+95% CI lower,0.06515814744997363
+95% CI upper,0.12339618106651405
+Welch t-statistic,6.3458609043807765
+P-value,2.2345985017425312e-10
+Treatment night conversion (%),21.452270357379845
+Control night conversion (%),21.131949095780307

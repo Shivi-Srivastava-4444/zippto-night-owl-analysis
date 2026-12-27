@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:           night_orders   R-squared:                       0.001
+Model:                            OLS   Adj. R-squared:                  0.001
+Method:                 Least Squares   F-statistic:                     52.42
+Date:                Sun, 27 Dec 2026   Prob (F-statistic):           8.30e-34
+Time:                        13:21:44   Log-Likelihood:            -1.0811e+05
+No. Observations:              336000   AIC:                         2.162e+05
+Df Residuals:                  335996   BIC:                         2.163e+05
+Df Model:                           3                                         
+Covariance Type:              cluster                                         
+==================================================================================
+                     coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------
+Intercept          0.0815      0.002     44.877      0.000       0.078       0.085
+treatment          0.0270      0.003      9.461      0.000       0.021       0.033
+week              -0.0004      0.000     -1.371      0.170      -0.001       0.000
+treatment:week    -0.0034      0.000     -7.701      0.000      -0.004      -0.003
+==============================================================================
+Omnibus:                   306578.836   Durbin-Watson:                   1.597
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):          9523219.984
+Skew:                           4.548   Prob(JB):                         0.00
+Kurtosis:                      27.444   Cond. No.                         30.1
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)

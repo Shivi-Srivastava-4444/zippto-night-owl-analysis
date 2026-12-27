@@ -1,0 +1,11 @@
+Cleaning Activity,Status
+Loaded raw datasets,Completed
+Converted numerical columns,Completed
+Converted is_test to Boolean,Completed
+Investigated missing values,Completed
+Removed exact duplicate rows,Completed
+Standardized text and city names,Completed
+Converted timestamps to IST,Completed
+Excluded test orders from analysis,Completed
+Separated orders by status,Completed
+Validated numerical values and IDs,Completed

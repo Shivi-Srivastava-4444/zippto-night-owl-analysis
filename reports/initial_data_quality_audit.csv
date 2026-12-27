@@ -1,0 +1,16 @@
+column,data_type,missing_values,missing_percentage,unique_values
+order_id,str,0,0.0,336547
+customer_id,str,0,0.0,40403
+store_id,str,0,0.0,28
+rider_id,str,0,0.0,240
+city,str,0,0.0,13
+created_at,str,0,0.0,333070
+source_system,str,0,0.0,2
+status,str,0,0.0,3
+gmv,float64,0,0.0,105242
+discount,float64,0,0.0,5120
+delivery_fee,float64,0,0.0,3
+promo_code,str,280899,82.56,2
+promised_minutes,int64,0,0.0,2
+delivered_minutes,float64,18921,5.56,24
+is_test,bool,0,0.0,2
