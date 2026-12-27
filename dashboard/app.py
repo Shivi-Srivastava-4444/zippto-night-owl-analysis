@@ -1,4 +1,3 @@
-"""Zippto Night Owl analytics dashboard. Run with: streamlit run dashboard/app.py"""
 from __future__ import annotations
 
 import json
@@ -12,7 +11,6 @@ import streamlit as st
 
 st.set_page_config(page_title="Zippto | Night Owl", page_icon="🌙", layout="wide")
 
-# Zippto's purple and lilac palette, retained from the supplied sample dashboard.
 INK, PURPLE, VIOLET, LILAC = "#3E2B52", "#542782", "#8060A5", "#C9B9DD"
 GREEN, RED, GREY, PAPER = "#8060A5", "#8B8193", "#918A99", "#FAF9FC"
 LAUNCH = pd.Timestamp("2026-09-28")
