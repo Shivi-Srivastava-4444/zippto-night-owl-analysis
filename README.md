@@ -252,7 +252,6 @@ Business Insights & Recommendations
 ## 💡 Key Takeaway
 
 The central objective of this project is not simply to determine whether night-time orders are increasing.
-
 It is to understand whether those orders generate sustainable economic value, whether customers develop repeat-order habits, and whether promotional incentives create lasting behavioral changes.
 
 **More orders do not necessarily mean more profit. Data-driven decisions must consider both growth and unit economics.**
